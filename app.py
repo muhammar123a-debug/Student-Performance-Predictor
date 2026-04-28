@@ -63,7 +63,7 @@ model, scaler = load_assets()
 with st.sidebar:
     st.image("https://cdn-icons-png.flaticon.com/512/3135/3135810.png", width=100)
     st.title("About Project")
-    st.info("Ye model multiple factors jaise study hours, sleep, aur mental health ko analyze kar ke aapka exam score predict karta hai.")
+    st.info("This model leverages key academic and lifestyle factors, such as study hours, sleep duration, and mental health ratings, to predict potential exam performance.")
     st.divider()
     st.markdown("### Developer Notes")
     st.caption("Developed with ❤️ using Python & Scikit-Learn")
